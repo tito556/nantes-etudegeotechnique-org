@@ -1,0 +1,52 @@
+# Geotechnique — Nantes
+
+> Geotechnical engineering services in Nantes, France.
+
+## Services
+- [Amelioration Sols](https://nantes.etudegeotechnique.org/amelioration-sols/)
+- [Ancrages](https://nantes.etudegeotechnique.org/ancrages/)
+- [Cbr Routier](https://nantes.etudegeotechnique.org/cbr-routier/)
+- [Chaussee Rigide](https://nantes.etudegeotechnique.org/chaussee-rigide/)
+- [Chaussee Souple](https://nantes.etudegeotechnique.org/chaussee-souple/)
+- [Colonnes Ballastees](https://nantes.etudegeotechnique.org/colonnes-ballastees/)
+- [Confidentialite](https://nantes.etudegeotechnique.org/confidentialite/)
+- [Densite Cone Sable](https://nantes.etudegeotechnique.org/densite-cone-sable/)
+- [Essai Cpt](https://nantes.etudegeotechnique.org/essai-cpt/)
+- [Essais Proctor](https://nantes.etudegeotechnique.org/essais-proctor/)
+- [Excavations](https://nantes.etudegeotechnique.org/excavations/)
+- [Excavations Profondes](https://nantes.etudegeotechnique.org/excavations-profondes/)
+- [Fondations](https://nantes.etudegeotechnique.org/fondations/)
+- [Geotechnique Routiere](https://nantes.etudegeotechnique.org/geotechnique-routiere/)
+- [Granulometrie](https://nantes.etudegeotechnique.org/granulometrie/)
+- [Injections](https://nantes.etudegeotechnique.org/injections/)
+- [Investigation](https://nantes.etudegeotechnique.org/investigation/)
+- [Isolation Sismique](https://nantes.etudegeotechnique.org/isolation-sismique/)
+- [Labo In Situ](https://nantes.etudegeotechnique.org/labo-in-situ/)
+- [Laboratoire](https://nantes.etudegeotechnique.org/laboratoire/)
+- [Limites Atterberg](https://nantes.etudegeotechnique.org/limites-atterberg/)
+- [Liquefaction](https://nantes.etudegeotechnique.org/liquefaction/)
+- [Masw](https://nantes.etudegeotechnique.org/masw/)
+- [Microzonage Sismique](https://nantes.etudegeotechnique.org/microzonage-sismique/)
+- [Murs Soutenement](https://nantes.etudegeotechnique.org/murs-soutenement/)
+- [Permeabilite In Situ](https://nantes.etudegeotechnique.org/permeabilite-in-situ/)
+- [Pieux](https://nantes.etudegeotechnique.org/pieux/)
+- [Puits Inspection](https://nantes.etudegeotechnique.org/puits-inspection/)
+- [Radiers](https://nantes.etudegeotechnique.org/radiers/)
+- [Refraction Sismique](https://nantes.etudegeotechnique.org/refraction-sismique/)
+- [Resistivite](https://nantes.etudegeotechnique.org/resistivite/)
+- [Semelles](https://nantes.etudegeotechnique.org/semelles/)
+- [Sismique](https://nantes.etudegeotechnique.org/sismique/)
+- [Sondages Spt](https://nantes.etudegeotechnique.org/sondages-spt/)
+- [Stabilite Talus](https://nantes.etudegeotechnique.org/stabilite-talus/)
+- [Surveillance Excavations](https://nantes.etudegeotechnique.org/surveillance-excavations/)
+- [Talus](https://nantes.etudegeotechnique.org/talus/)
+- [Triaxial](https://nantes.etudegeotechnique.org/triaxial/)
+- [Tunnels Sol Mou](https://nantes.etudegeotechnique.org/tunnels-sol-mou/)
+- [Vibrocompactage](https://nantes.etudegeotechnique.org/vibrocompactage/)
+
+## Contact
+- Website: https://nantes.etudegeotechnique.org/
+
+## About
+This site provides geotechnical engineering services in Nantes, France.
+Compliant with local and international standards (ASTM, ISO, country-specific norms).
